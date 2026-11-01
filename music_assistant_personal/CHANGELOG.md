@@ -1,3 +1,13 @@
+## 2.10.9.dev1
+
+- Remove the Experimental label from the add-on catalog.
+- Update the personal image to official Music Assistant stable 2.10.9.
+- Preserve local-edition matching, local FLAC recommendations, combined Similar
+  Tracks, Sonos HTTPS artwork, analysis sidecars, Sonic reconciliation,
+  one-second metadata pacing and synchronous single-track playlist additions.
+- Retain upstream Sonic media-type filtering and offline CPU/CUDA support.
+- Include official Sendspin pairing, player availability and playback fixes.
+
 ## 2.10.8.dev1
 
 - Update the personal image to official Music Assistant stable 2.10.8.
