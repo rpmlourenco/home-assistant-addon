@@ -1,3 +1,14 @@
+## 2.10.13.dev1
+
+- Update the personal image to official Music Assistant stable 2.10.13,
+  including all stable patches since 2.10.9.
+- Preserve local-edition identity, safe album refresh, local FLAC recommendations,
+  combined Similar Tracks, Sonos HTTPS artwork, analysis sidecars, offline CPU/CUDA
+  support, Sonic reconciliation, one-second metadata pacing, complete background
+  scans and synchronous single-track playlist additions.
+- Retain official playback, authentication, metadata and provider fixes, including
+  Smart Fades model-download recovery and Sonos grouping recovery.
+
 ## 2.10.9.dev1
 
 - Remove the Experimental label from the add-on catalog.
