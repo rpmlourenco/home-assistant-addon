@@ -1,3 +1,14 @@
+## 2.10.15.dev1
+
+- Update to official Music Assistant stable 2.10.15, including 2.10.14 fixes.
+- Preserve all personal edition/album protections, FLAC recommendations, combined
+  Similar Tracks, Sonos HTTPS artwork, analysis sidecars, offline CPU/CUDA support,
+  Sonic reconciliation, metadata pacing and single-track playlist behavior.
+- Keep official self-titled album/CUE fixes, WiiM seek, WebDAV setup and
+  SoundCloud authentication recovery.
+- Retain the official one-time migration that disables Smart Fades below the
+  recommended 6 GB RAM / 4 CPU cores; it can be enabled again in provider settings.
+
 ## 2.10.13.dev1
 
 - Update the personal image to official Music Assistant stable 2.10.13,
