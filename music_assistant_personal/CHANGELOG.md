@@ -1,3 +1,8 @@
+## 2.10.16.dev1
+
+- Update to official Music Assistant stable 2.10.16 for its security fix.
+- Preserve the personal FLAC, analysis sidecar and Sonos customizations.
+
 ## 2.10.15.dev1
 
 - Update to official Music Assistant stable 2.10.15, including 2.10.14 fixes.
